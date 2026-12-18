@@ -1,24 +1,31 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
+# IDE and metadata
+.metadata/
+.vscode/
+.idea/
 *.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+*.user
+
+# Build outputs
+target/
+**/target/
+build/
+dist/
+*.class
+*.jar
+*.war
+
+# Logs and runtime
+service-logs/
+*.log
+
+# Dependencies & Environments
+node_modules/
+**/node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Temporary html outputs
+temp_*.html
+test_*.pdf
